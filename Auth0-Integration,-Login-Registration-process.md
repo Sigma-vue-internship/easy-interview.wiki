@@ -3,17 +3,9 @@ If you want to **change integrations settings**, you should go main.js component
 Login and registration were fully provided by **Auth0**. Inside our app we used these Auth0 API methods
 for controling user actions:
 
-`const auth0 = useAuth0();`
+`auth0.loginWithRedirect();`
 
-`const isUserAuthenticated = auth0.isAuthenticated;`
-
-`function login() {`
-  `auth0.loginWithRedirect();`
-`}`
-
-`function logoutUser() {`
-  `auth0.logout({ returnTo: window.location.origin });`
-`}`
+`auth0.logout({ returnTo: window.location.origin });`
 
 Also we used **Auth0 Guards** on navigation, so if content guarder and user is not logged,
 user will be redirected to the login form, provided by Auth0 as well:
