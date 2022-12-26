@@ -4,7 +4,7 @@ Login and registration were fully provided by **Auth0**. Inside our app we used 
 for controling user actions:
 
 `auth0.loginWithRedirect();`
-
+----------more info what auth0 provides, and in which way-------
 `auth0.logout({ returnTo: window.location.origin });`
 
 Also we used **Auth0 Guards** on navigation, so if content guarder and user is not logged,
