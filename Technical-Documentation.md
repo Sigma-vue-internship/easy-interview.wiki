@@ -135,6 +135,10 @@ results, questions, user interface for interacting with quiz (add, delete questi
 There is also logic responsible for separating questions by categories and add all questions from category. These components separated by views
 with v-if directive: first view choose candidate, second choose questions, third quiz process of answering questions, that implemented inside
 `QuizList` component. Section with candidate choosing alocates inside `CandidateInfo` component.
+
+![image](https://user-images.githubusercontent.com/60715161/209691847-3656faab-d4c9-464d-9dc4-88028412dad4.png)
+
+
 common architecture of app (data flow, main concept)
 
 
