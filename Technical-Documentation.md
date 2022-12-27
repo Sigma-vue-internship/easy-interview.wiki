@@ -28,14 +28,14 @@ Stack of technologies
   1. **Vue.js 3** Reactive web framework for building user interfaces https://vuejs.org
 
   2. [Pinia](https://pinia.vuejs.org) abstract state manager for Vue.js, like React Redux or NgRx based on Flux pattern.
-     **The Flux pattern** consists of four main components:
-     **Actions**: These are the events that trigger a change in the application state. They are usually triggered by user interactions or external 
-     events.
-     **Dispatcher**: This is the central hub that receives actions and dispatches them to the appropriate store.
-     **Stores**: These are the objects that contain the application state and logic. They receive actions from the dispatcher and update their state 
-     accordingly.
-     **Views**: These are the visual components of the application that display the data and allow the user to interact with it. They receive updates 
-     from the stores and render the updated data to the user.
+     > **The Flux pattern** consists of four main components:
+>      **Actions**: These are the events that trigger a change in the application state. They are usually triggered by user interactions or external 
+>      events.
+>      **Dispatcher**: This is the central hub that receives actions and dispatches them to the appropriate store.
+>      **Stores**: These are the objects that contain the application state and logic. They receive actions from the dispatcher and update their state 
+>      accordingly.
+>      **Views**: These are the visual components of the application that display the data and allow the user to interact with it. They receive updates 
+>      from the stores and render the updated data to the user.
 
   3. **MockAPI** is a simple tool that lets you easily mock up APIs, generate
      custom data, and perform operations on it using RESTful interface https://mockapi.io
