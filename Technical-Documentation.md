@@ -99,7 +99,7 @@ other developers(not only), that can interview other developers O_o. Platform co
 * Last result widget
 ***
 ### Folder structure
-#### Folder structure
+ 
 **Folders:**
 1. `components` contains every Vue.js components and tests, as well as custom components.
 2. `dto` contains TS interfaces.
@@ -113,19 +113,19 @@ other developers(not only), that can interview other developers O_o. Platform co
 ![image](https://user-images.githubusercontent.com/60715161/209666873-f67f10ae-1cce-4683-b42d-dc7fe166a72d.png)
 
 ### Custom components
-1. EasyModal component responsible for open, close modal. You can provide modal body
+#### EasyModal component responsible for open, close modal. You can provide modal body
 with default slot.
 
 ![Blank diagram](https://user-images.githubusercontent.com/60715161/209649696-68b161a0-2076-41a1-a16a-45bf709f8e28.png)
 
-2. EasyDropdown component responsible for searchs that shows founded data arrays.
+#### EasyDropdown component responsible for searchs that shows founded data arrays.
 
 ![Blank diagram2](https://user-images.githubusercontent.com/60715161/209652961-0c6637f1-962c-40f9-aedd-386a98885c34.png)
 
-3. EasySwitch component emits inside parent 0 or 1 and questionId. It is used inside quiz, but can be 
+#### EasySwitch component emits inside parent 0 or 1 and questionId. It is used inside quiz, but can be 
 imported everywhere.
 
-4. Pagination component
+#### Pagination component
 
 ![Blank diagram4](https://user-images.githubusercontent.com/60715161/209674542-69717c24-c403-412f-a087-704b77b726f7.png)
 
