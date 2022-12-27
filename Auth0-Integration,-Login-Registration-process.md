@@ -1,4 +1,4 @@
-If you want to **change integrations settings**, you should go main.js component, inside method createAuth0.
+If you want to **change integrations settings**, you should go to `main.js` component, inside method createAuth0.
 
 Login and registration were fully provided by **Auth0**. Inside our app we used these Auth0 API methods
 for controling user actions:
