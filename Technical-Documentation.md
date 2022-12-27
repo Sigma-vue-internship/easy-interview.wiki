@@ -109,7 +109,14 @@ with default slot.
 
 ![Blank diagram2](https://user-images.githubusercontent.com/60715161/209652961-0c6637f1-962c-40f9-aedd-386a98885c34.png)
 
-3. ...
+3. EasySwitch component emits inside parent 0 or 1 and questionId. It is used inside quiz, but can be 
+imported everywhere.
+
+4. Pagination component
+
+![Blank diagram4](https://user-images.githubusercontent.com/60715161/209674542-69717c24-c403-412f-a087-704b77b726f7.png)
+
+Most of these components global, global imports can be added inside `components/common/index.js` file. 
 
 ### Add/Edit/Delete Question, Candidate
 
@@ -117,7 +124,7 @@ For these purposes we used modal windows with forms inside modal body.
 
 **Question components**: QuestionForm, QuestionsListView, EasyModal. For the form validations we used Vuelidate library,
 the code of which is located in hooks folder, useFormValidator.ts. useFormValidator imported inside question and candidate form components.
-Candidate components work the same.
+Candidate components work the same, but we used 2 way binding with v-model.
 
 ![Blank diagram3](https://user-images.githubusercontent.com/60715161/209665036-ce634e01-f3a3-458a-9e2b-828f751c3c49.png)
 
