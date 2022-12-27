@@ -88,6 +88,17 @@ other developers(not only), that can interview other developers O_o. Platform co
 * Login/Logout provided by Auth0
 * Last result widget
 ***
+### Folder structure
+1. Folder `components` contains every Vue.js components and tests, as well as custom components.
+2. Folder `dto` contains TS interfaces.
+3. Folder `hooks` contains helpers, analogue of mixins in Vue 2.
+4. Folder `router` contains router configuration file.
+5. Folder `service` contains helpers, that aren't used inside components, such as axiosInstance.
+6. Folder `stores` contains every Pinia stores, that are imported inside components.
+7. Folder `utils`  contains all utility functions such as formatters. 
+8. Folder `views` contains all components, that are used inside router-view(final view of one route). 
+![image](https://user-images.githubusercontent.com/60715161/209666873-f67f10ae-1cce-4683-b42d-dc7fe166a72d.png)
+
 ### Custom components
 1. EasyModal component responsible for open, close modal. You can provide modal body
 with default slot.
