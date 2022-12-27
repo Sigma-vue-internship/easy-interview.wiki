@@ -74,14 +74,20 @@ with registration credentials, so everyone can login and register on their own.
 ## Architecture 
 
 ### Main concept
-The main **idea ** of platform to help developers make interview proccess easy. Our platform created by developers for
+The main **idea** of platform to help developers make interview proccess easy. Our platform created by developers for
 other developers(not only), that can interview other developers O_o. Platform consists of these **features**:
 * Create an interviewee candidate
 * Create questions for interview by categories
+* Posibility to delete/edit candidate, question, result 
 * Create and start quiz with your set of questions
+* Quiz progress bar
 * Generate the final result from the answers to the questions
 * Posibility to check result in result section, in candidate section
 * Dynamic search for questions and candidates
+* Statistics provided by Chart.js
+* Login/Logout provided by Auth0
+* Last result widget
+
 common architecture of app (data flow, main concept)
 
 
