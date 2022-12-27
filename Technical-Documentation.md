@@ -25,7 +25,7 @@ state manager **Pinia** and mockAPI for backend. **TypeScript** was used for typ
 Stack of technologies
 
  The following technology stack was used to develop this project:
-  1. **Vue.js 3** Reactive web framework for building user interfaces https://vuejs.org
+  1. [Vue.js 3](https://vuejs.org) Reactive web framework for building user interfaces
 
   2. [Pinia](https://pinia.vuejs.org) abstract state manager for Vue.js, like React Redux or NgRx based on Flux pattern.
 >The Flux pattern consists of four main components:
