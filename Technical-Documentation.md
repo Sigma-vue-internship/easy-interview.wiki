@@ -97,6 +97,7 @@ other developers(not only), that can interview other developers O_o. Platform co
 6. Folder `stores` contains every Pinia stores, that are imported inside components.
 7. Folder `utils`  contains all utility functions such as formatters. 
 8. Folder `views` contains all components, that are used inside router-view(final view of one route). 
+
 ![image](https://user-images.githubusercontent.com/60715161/209666873-f67f10ae-1cce-4683-b42d-dc7fe166a72d.png)
 
 ### Custom components
@@ -128,6 +129,12 @@ Candidate components work the same, but we used 2 way binding with v-model.
 
 ![Blank diagram3](https://user-images.githubusercontent.com/60715161/209665036-ce634e01-f3a3-458a-9e2b-828f751c3c49.png)
 
+### Quiz constructor/Result generation
+Quiz constructor consists of 3 components: main parent component `QuizConstructorView` that contains fetching data methods for candidates,
+results, questions, user interface for interacting with quiz (add, delete questions, answer question, post quiz) and quiz result generation.
+There is also logic responsible for separating questions by categories and add all questions from category. These components separated by views
+with v-if directive: first view choose candidate, second choose questions, third quiz process of answering questions, that implemented inside
+`QuizList` component. Section with candidate choosing alocates inside `CandidateInfo` component.
 common architecture of app (data flow, main concept)
 
 
