@@ -113,16 +113,19 @@ other developers(not only), that can interview other developers O_o. Platform co
 ![image](https://user-images.githubusercontent.com/60715161/209666873-f67f10ae-1cce-4683-b42d-dc7fe166a72d.png)
 
 ### Custom components
-#### EasyModal component responsible for open, close modal. You can provide modal body
+EasyModal
+EasyModal component responsible for open, close modal. You can provide modal body
 with default slot.
 
 ![Blank diagram](https://user-images.githubusercontent.com/60715161/209649696-68b161a0-2076-41a1-a16a-45bf709f8e28.png)
 
-#### EasyDropdown component responsible for searchs that shows founded data arrays.
+#### EasyDropdown
+EasyDropdown component responsible for searchs that shows founded data arrays.
 
 ![Blank diagram2](https://user-images.githubusercontent.com/60715161/209652961-0c6637f1-962c-40f9-aedd-386a98885c34.png)
 
-#### EasySwitch component emits inside parent 0 or 1 and questionId. It is used inside quiz, but can be 
+#### EasySwitch
+EasySwitch component emits inside parent 0 or 1 and questionId. It is used inside quiz, but can be 
 imported everywhere.
 
 #### Pagination component
