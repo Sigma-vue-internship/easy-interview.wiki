@@ -87,6 +87,11 @@ other developers(not only), that can interview other developers O_o. Platform co
 * Statistics provided by Chart.js
 * Login/Logout provided by Auth0
 * Last result widget
+***
+### Custom components
+1. EasyModal component responsible for open, close modal. You can provide modal body
+with default slot.
+![Blank diagram](https://user-images.githubusercontent.com/60715161/209649696-68b161a0-2076-41a1-a16a-45bf709f8e28.png)
 
 common architecture of app (data flow, main concept)
 
