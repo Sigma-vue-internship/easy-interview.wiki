@@ -91,13 +91,24 @@ other developers(not only), that can interview other developers O_o. Platform co
 ### Custom components
 1. EasyModal component responsible for open, close modal. You can provide modal body
 with default slot.
+
 ![Blank diagram](https://user-images.githubusercontent.com/60715161/209649696-68b161a0-2076-41a1-a16a-45bf709f8e28.png)
+
 2. EasyDropdown component responsible for searchs that shows founded data arrays.
+
 ![Blank diagram2](https://user-images.githubusercontent.com/60715161/209652961-0c6637f1-962c-40f9-aedd-386a98885c34.png)
 
-common architecture of app (data flo
+3. ...
 
-w, main concept)
+### Add/Edit/Delete Question, Candidate
+For these purposes we used modal windows with forms inside modal body.
+> Question components: QuestionForm, QuestionsListView, EasyModal. For the form validations we used Vuelidate library,
+the code of which is located in hooks folder, useFormValidator.ts. useFormValidator imported inside question and candidate form components.
+Candidate components work the same.
+
+![Blank diagram3](https://user-images.githubusercontent.com/60715161/209665036-ce634e01-f3a3-458a-9e2b-828f751c3c49.png)
+
+common architecture of app (data flow, main concept)
 
 
 
