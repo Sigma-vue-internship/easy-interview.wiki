@@ -54,7 +54,7 @@ Stack of technologies
 
 If you want to **change integrations settings**, you should go to `main.js` component, inside method createAuth0.
 
-Login and registration were fully provided by **Auth0**. Inside our app we used these Auth0 API methods
+Login and registration were fully provided by **Auth0**. Third party API Auth0 provide following methods
 for controling user actions:
 
 `auth0.loginWithRedirect();`
