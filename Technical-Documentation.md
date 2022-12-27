@@ -102,7 +102,7 @@ with default slot.
 
 ### Add/Edit/Delete Question, Candidate
 For these purposes we used modal windows with forms inside modal body.
-> Question components: QuestionForm, QuestionsListView, EasyModal. For the form validations we used Vuelidate library,
+**Question components**: QuestionForm, QuestionsListView, EasyModal. For the form validations we used Vuelidate library,
 the code of which is located in hooks folder, useFormValidator.ts. useFormValidator imported inside question and candidate form components.
 Candidate components work the same.
 
