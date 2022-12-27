@@ -54,14 +54,14 @@ Stack of technologies
 
 If you want to **change integrations settings**, you should go to `main.js` component, inside method createAuth0.
 
-Login and registration were fully provided by **Auth0**. Third party API Auth0 provide following methods
+Login and registration were fully provided by [Auth0](https://auth0.com). Third party API Auth0 provide following methods
 for controling user actions:
 
 `auth0.loginWithRedirect();`
 
 `auth0.logout({ returnTo: window.location.origin });`
 
-If you want to change auth0 settings, you have to ask me for credentials and then you can modify Callback URLs, Auth0 Database,
+If you want to change auth0 settings, you have to ask [me](https://t.me/piiiip) for credentials and then you can modify Callback URLs, Auth0 Database,
 Allowed WebOrigins, Logout URLs ets.
 
 ![image](https://user-images.githubusercontent.com/60715161/209638008-c0ed87a1-4d09-46ab-afdf-4744746bc873.png)
