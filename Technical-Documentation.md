@@ -136,7 +136,7 @@ There is also logic responsible for separating questions by categories and add a
 with v-if directive: first view choose candidate, second choose questions, third quiz process of answering questions, that implemented inside
 `QuizList` component. Section with candidate choosing alocates inside `CandidateInfo` component.
 
-![image](https://user-images.githubusercontent.com/60715161/209691847-3656faab-d4c9-464d-9dc4-88028412dad4.png)
+![image](https://user-images.githubusercontent.com/60715161/209691944-050032c1-c092-43d1-a37c-e0c666409923.png)
 
 
 common architecture of app (data flow, main concept)
