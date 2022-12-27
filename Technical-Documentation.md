@@ -87,7 +87,7 @@ with registration credentials, so everyone can login and register on their own.
 The main **idea** of platform to help developers make interview proccess easy. Our platform created by developers for
 other developers(not only), that can interview other developers O_o.
 
-![image](https://user-images.githubusercontent.com/60715161/209701421-12ef68d2-a036-4e0d-8878-bbd48dfcb1d3.png)
+![image](https://user-images.githubusercontent.com/60715161/209701515-08a86cd8-7dcc-40ca-92eb-9b70d25a6de7.png)
 
 Platform consists of these **features**:
 * Create an interviewee candidate
