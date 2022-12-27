@@ -92,6 +92,8 @@ other developers(not only), that can interview other developers O_o. Platform co
 1. EasyModal component responsible for open, close modal. You can provide modal body
 with default slot.
 ![Blank diagram](https://user-images.githubusercontent.com/60715161/209649696-68b161a0-2076-41a1-a16a-45bf709f8e28.png)
+2. EasyDropdown component responsible for searchs that shows founded data arrays.
+![image](https://user-images.githubusercontent.com/60715161/209652873-0204831b-a351-40f5-9185-96ac256ac19d.png)
 
 common architecture of app (data flow, main concept)
 
