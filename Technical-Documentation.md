@@ -37,18 +37,18 @@ Stack of technologies
 >Views: These are the visual components of the application that display the data and allow the user to interact with it. They receive updates 
 >from the stores and render the updated data to the user.
 
-  3. **MockAPI** is a simple tool that lets you easily mock up APIs, generate
-     custom data, and perform operations on it using RESTful interface https://mockapi.io
+  3. [MockAPI](https://mockapi.io) is a simple tool that lets you easily mock up APIs, generate
+     custom data, and perform operations on it using RESTful interface 
 
-  4. **Auth0** for user login and registration process https://auth0.com
+  4. [Auth0](https://auth0.com) for user login and registration process
 
-  5. **TypeScript** for better typisation https://www.typescriptlang.org
+  5. [TypeScript](https://www.typescriptlang.org) for better typisation 
 
-  6. **Bootstrap** for fast, responsive layout styling https://getbootstrap.com
+  6. [Bootstrap](https://getbootstrap.com) for fast, responsive layout styling 
 
-  7. **Vite** fast bundler and dev server https://vitejs.dev
+  7. [Vite](https://vitejs.dev) fast bundler and dev server 
 
-  8. **Vitest** a vite-native unit test framework https://vitest.dev
+  8. [Vitest](https://vitest.dev) a vite-native unit test framework 
 
 ## Auth0 Integration, Login Registration process
 
