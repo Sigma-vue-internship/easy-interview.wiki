@@ -1,3 +1,5 @@
+## Installation and Configuration
+
 To start developing project you have to provide these commands:
 
 Install all necessary modules
@@ -11,6 +13,8 @@ To run tests
 
 If you want to check test coverage
 `npm run test:coverage`
+
+## Tech Stack
 
 Our project is a reactive single-page application written in **JavaScript**.
 For development we used frontend framework **Vue.js 3** with Composition API,
