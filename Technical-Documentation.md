@@ -1,6 +1,8 @@
+---------git flow-----------
 ## Installation and Configuration
 
 To start developing project you have to provide these commands:
+
 Clone repo
 `git clone https://github.com/Sigma-vue-internship/easy-interview.git`
 
