@@ -69,4 +69,21 @@ user will be redirected to the login form, provided by Auth0 as well:
 
 We did not separate our guarded content for every user personally, so every user
 has access to EasyInterview data inside mockApi database tables. Also there is no restriction
-with registration credentials, so everyone can login and register on their own. 
+with registration credentials, so everyone can login and register on their own.
+
+## Architecture 
+
+### Main concept
+The main **idea ** of platform to help developers make interview proccess easy. Our platform created by developers for
+other developers(not only), that can interview other developers O_o. Platform consists of these **features**:
+* Create an interviewee candidate
+* Create questions for interview by categories
+* Create and start quiz with your set of questions
+* Generate the final result from the answers to the questions
+* Posibility to check result in result section, in candidate section
+* Dynamic search for questions and candidates
+common architecture of app (data flow, main concept)
+
+
+
+architecture of backend (using UML Diagrams will be a good choice) how add new :endpoint or data to backend architecture of client side (files structure, components, store, etc) test coverage (what parts of code has test coverage and why, CI/CD process)
