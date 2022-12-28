@@ -199,7 +199,12 @@ Project consists of 4 tables:
 * candidateResults
 We don't have relations much, all tables are static, there only 1 relation one to many - candidates table and result table. One
 candidate has many results. Table results contains records with single candidate results array.  
+### Entity Diagram
 
 ![UML_DB](https://user-images.githubusercontent.com/60715161/209850776-e841b513-5f88-437f-b06d-54dd33b5ddae.png)
 
-(using UML Diagrams will be a good choice) how add new :endpoint or data to backend architecture of client side (files structure, components, store, etc) test coverage (what parts of code has test coverage and why, CI/CD process)
+### How to add endpoint ?
+
+If you want to add endpoint, or change database structure, you should sign up on [mockAPI](https://mockapi.io) third party API, and ask for credentials 
+[developer](https://t.me/piiiip). 
+how add new :endpoint or data to backend architecture of client side (store, etc) test coverage (what parts of code has test coverage and why)
