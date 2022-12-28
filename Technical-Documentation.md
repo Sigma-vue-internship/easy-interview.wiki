@@ -180,6 +180,13 @@ with v-if directive: first view choose candidate, second choose questions, third
 
 ![QuizConstructor](https://user-images.githubusercontent.com/60715161/209692071-cefb2942-0a2f-498b-81f3-f11cf86153b6.png)
 
+After quiz complition, result will be generated inside postResult and postPercentageResult functions, and user will be redirected to result page.
+
+### Result page
+Components that are responsible for result render: `SingleResult`, `CategoryListItem`, `ListItem`. Below you can see props and emits flow of these
+components:
+
+![ResultsDiagram](https://user-images.githubusercontent.com/60715161/209842842-99759259-8889-4236-8e00-f28720f7c633.png)
 
 
 common architecture of app (data flow, main concept)
