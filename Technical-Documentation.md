@@ -1,5 +1,26 @@
----------git flow-----------
-## Installation and Configuration
+## Git Flow
+
+If you want to start writing code on this project, please follow these rules of git flow:
+
+1. To start creating new feature, or resolve existing bug ets. firstly 
+create new issue inside github Issues section with proper description;
+
+2. Set estimation points to this issue and labels;
+
+3. After issue got created you can create branch with proper prefix: feature/your-branch,
+bugfix/your-branch, refactor/your-branch, enchancement/your-branch;
+
+4. To commit your code, add please number of issue in the form of `-m "#99 my commit"`;
+
+5. Also your code should pass all the tests and lints rules, so that the **CI/CD** gates do not fall down.
+We set up a CI/CD gate that requires all code changes to be automatically tested before they can be merged.
+This helps ensure that changes do not break existing functionality.
+
+6. The last point, if you have not permission to merge code, your code should be reviewed by another developer
+and SonarCloud should not argue.
+
+
+## Installation and Configurations
 
 To start developing project you have to provide these commands:
 
