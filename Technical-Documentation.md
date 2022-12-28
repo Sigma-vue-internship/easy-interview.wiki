@@ -203,7 +203,7 @@ candidate has many results. Table results contains records with single candidate
 
 ![UML_DB](https://user-images.githubusercontent.com/60715161/209850776-e841b513-5f88-437f-b06d-54dd33b5ddae.png)
 
-### How to add endpoint ?
+### Add endpoint
 
 If you want to add endpoint, or change database structure, you should sign up on [mockAPI](https://mockapi.io) third party API, and ask for credentials 
 [developer](https://t.me/piiiip). 
