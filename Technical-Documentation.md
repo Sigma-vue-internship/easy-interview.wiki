@@ -191,6 +191,15 @@ components:
 
 common architecture of app (data flow, main concept)
 
+## Architecture of backend
+Project consists of 4 tables:
+* questions
+* candidates
+* results
+* candidateResults
+We don't have relations much, all tables are static, there only 1 relation one to many - candidates table and result table. One
+candidate has many results. Table results contains records with single candidate results array.  
 
+![UML_DB](https://user-images.githubusercontent.com/60715161/209850615-bd69ddb6-ab8e-4fc0-b1cb-8252a135c19d.png)
 
-architecture of backend (using UML Diagrams will be a good choice) how add new :endpoint or data to backend architecture of client side (files structure, components, store, etc) test coverage (what parts of code has test coverage and why, CI/CD process)
+(using UML Diagrams will be a good choice) how add new :endpoint or data to backend architecture of client side (files structure, components, store, etc) test coverage (what parts of code has test coverage and why, CI/CD process)
