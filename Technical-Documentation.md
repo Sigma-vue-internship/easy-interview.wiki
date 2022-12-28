@@ -7,8 +7,8 @@ create new issue inside github Issues section with proper description;
 
 2. Set estimation points to this issue and labels;
 
-3. After issue got created you can create branch with proper prefix: feature/your-branch,
-bugfix/your-branch, refactor/your-branch, enchancement/your-branch;
+3. After issue got created you can create branch with proper prefix: `feature/your-branch,`
+`bugfix/your-branch, refactor/your-branch, enchancement/your-branch`;
 
 4. To commit your code, add please number of issue in the form of `-m "#99 my commit"`;
 
