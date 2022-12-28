@@ -206,5 +206,12 @@ candidate has many results. Table results contains records with single candidate
 ### Add endpoint
 
 If you want to add endpoint, or change database structure, you should sign up on [mockAPI](https://mockapi.io) third party API, and ask for credentials 
-[developer](https://t.me/piiiip). 
-how add new :endpoint or data to backend architecture of client side (store, etc) test coverage (what parts of code has test coverage and why)
+[developer](https://t.me/piiiip).
+
+## Test coverage
+
+For testing purposes we used [Vitest](https://vitest.dev/), pinia/testing, vue-test-utils. Our project has coverage more than 75%,
+if you want maintain code quality and avoid bugs, keep this value on the same level.
+
+![image](https://user-images.githubusercontent.com/60715161/209853867-9a6c5245-b390-4a8f-af1b-41711e208a25.png)
+  
