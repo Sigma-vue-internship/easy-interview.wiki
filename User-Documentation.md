@@ -174,7 +174,7 @@ After filling in all the fields, press the Add button. Done. Now this person can
 > If you suddenly change your mind about creating a question, you can click on the gray cross in the upper right corner of this window at any time.
 
 ## How to edit Candidate?
-You can edit candidate`s data only on his page. To do this, in the candidates section, select the one whose information we want to change. Click on the card and you will redirect to his page. Next, click on a green pencil next to candidate`s name.
+You can edit candidate's data only on his page. To do this, in the candidates section, select the one whose information we want to change. Click on the card and you will redirect to his page. Next, click on a green pencil next to candidate`s name.
 
 ![editcandidate](https://user-images.githubusercontent.com/115620222/209955105-8ef57039-9d70-4f9c-87be-9d7e74bda1bd.jpg)
 
