@@ -13,12 +13,12 @@ Next, In the form that appears, select Sign Up(1), or continue with Google (2).
 If you choose first option. You enter the login, come up with a password and click continue. If You choose continue with Google, You will be redirect to accounts google, where you need to log in with your google account.
 
 > **Pay attention**, your password must contain:
->* At least 8 characters
->* At least 3 of the following:
->  * Lower case letters (a-z)
->  * Upper case letters (A-Z)
->  * Numbers (0-9)
->  * Special characters (e.g. !@#$%^&*)
+> 1.  At least 8 characters
+> 2.  At least 3 of the following:
+> >  * Lower case letters (a-z)
+> >  * Upper case letters (A-Z)
+> >  * Numbers (0-9)
+> >  * Special characters (e.g. !@#$%^&*)
 
 
 Next step, the application will ask for access to your profile and email address. This is necessary to be able to identify you in the future. Press accept.
