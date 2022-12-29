@@ -43,11 +43,11 @@ After clicking, a drop-down menu with active links will appear on the right side
 Now let's talk more detailed about each component and what we can see there.
 
 ## Candidates
-So, about the candidates section. Here we can view the list of all candidates that exist in the application. We also have the opportunity to add new candidates. You can read how to [add candidate](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-add-candidate)
+So, about the candidates section. Here we can view the list of all candidates that exist in the application. We also have the opportunity to add new candidates. You can read how to [add candidate](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-add-candidate)
 
 ![image](https://user-images.githubusercontent.com/115620222/209949659-3163b1e7-3d18-4534-95f2-3c46dc6a86d9.png)
 
-By clicking on the card with the needed candidate, we can go to his page and read more information about him. It is possible to go to the candidate's LinkedIn page. The link in the profile is active. And here we can edit the information about him or delete the candidate's page. You can learn more about how to [edit](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-edit-candidate) or [delete](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-delete-candidate) candidate.
+By clicking on the card with the needed candidate, we can go to his page and read more information about him. It is possible to go to the candidate's LinkedIn page. The link in the profile is active. And here we can edit the information about him or delete the candidate's page. You can learn more about how to [edit](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-edit-candidate) or [delete](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-delete-candidate) candidate.
 
 ![image](https://user-images.githubusercontent.com/115620222/209949740-4137a3bb-1fc6-44bd-94c6-b025289fd128.png)
 
@@ -57,14 +57,14 @@ In this section, all questions are group by category. In the right corner of eac
 
 ![image](https://user-images.githubusercontent.com/115620222/209949838-90c0915d-a377-44c3-b424-512875e3d6cd.png)
 
-If you want to view the entire list of questions, you need to go to the chooses category. Where you will be able to add new questions and edit or delete existing ones. You can learn more about how to [add](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-add-questions) , [edit](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-edit-question), [delete](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-delete-question) questions.
+If you want to view the entire list of questions, you need to go to the chooses category. Where you will be able to add new questions and edit or delete existing ones. You can learn more about how to [add](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-add-questions) , [edit](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-edit-question), [delete](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-delete-questions) questions.
 
 ![image](https://user-images.githubusercontent.com/115620222/209950183-7697a277-0aa0-454f-9c4b-caf779a2b643.png)
 
 > Note: if there is no category you need in the list of categories, please contact [developer](https://t.me/IraShumak).
 
 ## Create quiz/ Pass quiz
-If you already create candidate and questions, we can start quiz creating. This is exactly what this application was created for. All questions are grouped by category, which makes the quiz process more convenient. All marked (correct or not) answers will be display in real time in the progress bar. The overall progress of the quiz will also be display.  After saving the quiz, all this information will be available for viewing. You can read more about how to create quizzes [here](https://github.com/Sigma-vue-internship/easy-interview/wiki/_new#how-to-create-and-pass-quiz).
+If you already create candidate and questions, we can start quiz creating. This is exactly what this application was created for. All questions are grouped by category, which makes the quiz process more convenient. All marked (correct or not) answers will be display in real time in the progress bar. The overall progress of the quiz will also be display.  After saving the quiz, all this information will be available for viewing. You can read more about how to create quizzes [here](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-create-and-pass-quiz).
 
 ![image](https://user-images.githubusercontent.com/115620222/209950897-4761452c-1ee8-4c17-9368-5d3b0dc420e4.png)
 
