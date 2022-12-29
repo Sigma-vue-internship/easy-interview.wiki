@@ -193,7 +193,7 @@ After filling in all the fields, press the Add button. Done. Now in profile you 
 > If you suddenly change your mind about creating a question, you can click on the gray cross in the upper right corner of this window at any time.
 
 ## How to delete Candidate?
-You can edit candidate`s data only on his page. To do this, in the candidates section, select the one whose information we want to change. Click on the card and you will redirect to his page. Next, click on a red basket next to candidate`s name.
+You can edit candidate's data only on his page. To do this, in the candidates section, select the one whose information we want to change. Click on the card and you will redirect to his page. Next, click on a red basket next to candidate`s name.
 
 ![deletecandidate](https://user-images.githubusercontent.com/115620222/209955303-2dc5b9f8-96b4-4355-bf2c-333a99990e72.jpg)
 
