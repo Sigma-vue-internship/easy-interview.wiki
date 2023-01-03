@@ -178,6 +178,8 @@ There is also logic responsible for separating questions by categories and add a
 with v-if directive: first view choose candidate, second choose questions, third quiz process of answering questions, that implemented inside
 `QuizList` component. Section with candidate choosing alocates inside `CandidateInfo` component.
 
+![comp_diagram](https://user-images.githubusercontent.com/60715161/210338362-378719bf-5f66-43dd-a355-438ebe031238.png)
+
 ![QuizConstructor](https://user-images.githubusercontent.com/60715161/209692071-cefb2942-0a2f-498b-81f3-f11cf86153b6.png)
 
 After quiz complition, result will be generated inside postResult and postPercentageResult functions, and user will be redirected to result page.
