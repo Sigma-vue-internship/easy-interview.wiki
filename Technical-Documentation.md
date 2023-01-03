@@ -140,7 +140,8 @@ Platform consists of these **features**:
 ![image](https://user-images.githubusercontent.com/60715161/209666873-f67f10ae-1cce-4683-b42d-dc7fe166a72d.png)
 
 ### Custom components
-EasyModal
+**EasyModal**
+
 EasyModal component responsible for open, close modal. You can provide modal body
 with default slot.
 
