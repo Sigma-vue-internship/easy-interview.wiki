@@ -192,7 +192,7 @@ components:
 common architecture of app (data flow, main concept)
 
 ## Architecture of backend
-Project consists of 4 tables:
+Database consists of 4 tables:
 * questions
 * candidates
 * results
