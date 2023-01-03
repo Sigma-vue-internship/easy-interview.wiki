@@ -197,6 +197,7 @@ Database consists of 4 tables:
 * candidates
 * results
 * candidateResults
+
 We don't have relations much, all tables are static, there only 1 relation one to many - candidates table and result table. One
 candidate has many results. Table results contains records with single candidate results array.  
 ### Entity Diagram
