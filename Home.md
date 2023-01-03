@@ -4,7 +4,8 @@ Feel free to ask questions from the main developers [Ira](https://t.me/IraShumak
 For this project, we have created two types of documentation:
 
 ***
-
+Technical documentation describes the basic structure of the application, its architecture, methods of writing code, backend, etc.
 Technical - https://github.com/Sigma-vue-internship/easy-interview/wiki/Technical-Documentation
 
+User documentation describes the process of using this application, all useсases, detailed instructions and tips.
 User documentation - https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation
