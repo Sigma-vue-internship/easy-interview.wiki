@@ -39,6 +39,16 @@ To run tests
 If you want to check test coverage
 `npm run test:coverage`
 
+## Deployment
+
+We deployed our app on Netlify with deploy actions, provided by Netlify. If you want to deploy something
+please make changes on `develop` branch, and only then merge from `develop` into master branch. To deploy follow these steps:
+1. Create PR with your branch to develop;
+2. Check if CI doesn't throw errors and after this merge into develop from your branch;
+3. Create PR to merge into master from develop, approve changes and merge;
+
+After these 3 steps, changes will be automatically applied. 
+
 ## Tech Stack
 
 Our project is a reactive single-page application written in **JavaScript**.
