@@ -2,7 +2,7 @@
 [Easy interview](https://easy-interview.netlify.app) is an application created by developers for developers. Main idea of our application is to make the interview process easier and faster.  You no longer need to improvise with questions during interviews. Now you can prepare and structure a list of the necessary questions and answers in advance.  
 Also, at any time, you can refresh the candidate's memory or his interview results.  Since all the information is well structured, it will take only a few minutes to find the right one
 # Registration
-First step is [registration](https://dev-epuimnxm.us.auth0.com/u/login?state=hKFo2SBDT2FnODVPMUVVYWRMUmJ0NXBUX1dIMDJpMktsWEczcKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGVydThxdkN5aDlGbjRYV3RTWFJmcUJORnVTRGVmYWdJo2NpZNkgMHpKYTVhS0QxT244SW9GOUVjMEVtVGlIMXJlaURnQ0Q). Click the Log In button in the upper right corner of the screen.
+For using this app [registration](https://dev-epuimnxm.us.auth0.com/u/login?state=hKFo2SBDT2FnODVPMUVVYWRMUmJ0NXBUX1dIMDJpMktsWEczcKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGVydThxdkN5aDlGbjRYV3RTWFJmcUJORnVTRGVmYWdJo2NpZNkgMHpKYTVhS0QxT244SW9GOUVjMEVtVGlIMXJlaURnQ0Q) is required. Click the Log In button in the upper right corner of the screen.
 
 ![login jpeg](https://user-images.githubusercontent.com/115620222/209942391-c45e98b5-9ce4-4693-b995-c02101cdaff3.jpg)
 
