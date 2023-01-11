@@ -28,8 +28,6 @@ Next step, the application will ask for access to your profile and email address
 Registration finished. Now it is possible to login with chosen email and password.
 
 # Functionality
-Sketched an application, it looks like this:
-
 ![appStructure](https://user-images.githubusercontent.com/115620222/209948167-664cdfb4-dd8c-4365-a453-acbb0b075dd8.png)
 
 For quickly move through the application, there are added main links to the navigation. Navigation button located here:
