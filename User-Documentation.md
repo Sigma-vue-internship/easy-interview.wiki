@@ -32,15 +32,13 @@ Sketched an application, it looks like this:
 
 ![appStructure](https://user-images.githubusercontent.com/115620222/209948167-664cdfb4-dd8c-4365-a453-acbb0b075dd8.png)
 
-For quickly move through the application, there are added main links to the navigation. You can find it here:
+For quickly move through the application, there are added main links to the navigation. Navigation button located here:
 
 ![nav](https://user-images.githubusercontent.com/115620222/209949289-1686ab67-29d1-489f-96ab-a794b5039588.jpg)
 
 Click by navigation button and drop-down menu with active links will appeared on the right side of the screen.
 
 ![image](https://user-images.githubusercontent.com/115620222/209949390-787bbbb1-ee64-4725-9b5c-4de6e501cde2.png)
-
-Now let's talk more detailed about each component and what we can see there.
 
 ## Candidates
 In [candidates section](https://easy-interview.netlify.app/candidates?page=1) is displayed the list of all candidates that exist in the application. Also here is possible to add new candidates. In case of problems, read how [add candidate](https://github.com/Sigma-vue-internship/easy-interview/wiki/User-Documentation#how-to-add-candidate).
@@ -195,6 +193,8 @@ After filling in all the fields, press the Add button. Done. Now in profile you 
 
 ## How to delete Candidate?
 Deletion candidate's data is available only on his page. In the [candidate's section](https://easy-interview.netlify.app/candidates?page=1), select the one whose information need to be deleted. Click on the card and app will redirected to his profile. Next, click on a red basket next to candidate's name.
+
+> Before deleting candidate, make sure that you delete his quiz results. Otherwise you won't be able to delete candidate.
 
 ![deletecandidate](https://user-images.githubusercontent.com/115620222/209955303-2dc5b9f8-96b4-4355-bf2c-333a99990e72.jpg)
 
